@@ -2,9 +2,9 @@
 title: Kullanım Şartları
 ---
 
-# udhkur — Kullanım Şartları
+# Islamic Trivia — Kullanım Şartları
 
-**Son güncelleme:** 2026-06-28
+**Son güncelleme:** 2026-07-02
 
 Bu Uygulamayı indirip kullanarak aşağıdaki şartları kabul etmiş
 sayılırsınız. Şartları kabul etmiyorsanız Uygulamayı kullanmayın.
@@ -13,7 +13,7 @@ sayılırsınız. Şartları kabul etmiyorsanız Uygulamayı kullanmayın.
 
 ## 1. Hizmet
 
-**udhkur**, İslami öğrenim için hazırlanmış bir mobil uygulamadır.
+**Islamic Trivia**, İslami öğrenim için hazırlanmış bir mobil uygulamadır.
 İçerik şunları kapsar:
 
 - Kategori bazlı quiz modülleri (Akaid, İbadet, Siyer, Kur'an
@@ -34,9 +34,8 @@ Uygulamayı kullanmak için bir hesap oluşturmanız gerekir. Hesap
 oluştururken:
 
 - Doğru ve güncel bilgi vermeniz beklenir
-- Hesabınızın güvenliğinden (şifre, cihaz) **siz** sorumlusunuz
-- Hesabınızdaki tüm aktiviteden siz sorumlusunuz — başkasıyla
-  paylaşırsanız sonuçlarına katlanırsınız
+- Hesabınızdaki tüm aktiviteden siz sorumlusunuz.
+- Hesap bilgilerinizin üçüncü kişilerle paylaşılmasından doğabilecek her türlü zarardan sorumluluk tarafınıza aittir.
 
 ---
 
@@ -65,7 +64,7 @@ Uygulama dini içerik sunar. Bu içerik:
 - **"Olduğu gibi"** sunulur — mutlak doğruluk garantisi verilmez
 - **Genel bilgilendirme** amaçlıdır, **fıkhi danışmanlık değildir**
 - Tartışmalı mezhebî konularda Diyanet İlmihali ve klasik kaynaklara
-  yaslanılır, ancak **her ayrıntı kontrol edilmemiş** olabilir
+  yaslanılır, ancak mutlak doğruluk garantisi verilmez.
 
 **Dini bir konuda kesin hüküm gerektiren durumlarda mutlaka yetkili
 bir İslami otorite ile (Diyanet, Müftülük, İlahiyatçı)
@@ -95,7 +94,7 @@ Aşağıdakiler için **açık veya zımni hiçbir garanti verilmez**:
 
 - Uygulamanın kesintisiz çalışacağı
 - Hatasız olduğu
-- İçeriğin %100 doğru olduğu
+- İçeriğin mutlak doğru olduğu
 - Belli bir amaca uygunluğu
 
 **Geliştirici (Kağan Mert Yılmaz) Uygulama'nın kullanımından
