@@ -1,8 +1,8 @@
 ---
-title: udhkur
+title: Islamic Trivia
 ---
 
-# udhkur
+#  Islamic Trivia
 
 İslami öğrenim mobil uygulaması.
 
