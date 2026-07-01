@@ -2,11 +2,11 @@
 title: Gizlilik Politikası
 ---
 
-# udhkur — Gizlilik Politikası
+# Islamic Trivia — Gizlilik Politikası
 
 **Son güncelleme:** 2026-06-28
 
-Bu belge, **udhkur** mobil uygulamasının (bundan sonra "Uygulama")
+Bu belge, **Islamic Trivia** mobil uygulamasının (bundan sonra "Uygulama")
 kullanıcılarından hangi verileri topladığını, neden topladığını, nasıl
 sakladığını ve haklarınızı nasıl kullanabileceğinizi anlatır.
 
@@ -18,7 +18,7 @@ sakladığını ve haklarınızı nasıl kullanabileceğinizi anlatır.
 |--|--|
 | Veri sorumlusu | **Kağan Mert Yılmaz** (bireysel geliştirici) |
 | İletişim | **islamstrivia@gmail.com** |
-| Uygulama | udhkur — Mobil İslami Öğrenme Uygulaması |
+| Uygulama | Islamic Trivia — Mobil İslami Öğrenme Uygulaması |
 
 Bu belge **6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK)
 Madde 10** kapsamında aydınlatma yükümlülüğünü ve AB **GDPR Madde 13**
