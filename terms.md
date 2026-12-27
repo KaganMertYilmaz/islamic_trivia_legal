@@ -4,146 +4,135 @@ title: Kullanım Şartları
 
 # Islamic Trivia — Kullanım Şartları
 
-**Son güncelleme:** 2026-07-02
+**Son güncelleme:** 2026-12-27
 
-Bu Uygulamayı indirip kullanarak aşağıdaki şartları kabul etmiş
-sayılırsınız. Şartları kabul etmiyorsanız Uygulamayı kullanmayın.
+Islamic Trivia'ya hoş geldiniz. Bu sayfa, Uygulamayı kullanırken
+karşılıklı olarak neye güvenebileceğimizi anlatır. Uygulamayı
+kullanmaya devam ederek bu şartları kabul etmiş olursunuz.
 
 ---
 
 ## 1. Hizmet
 
-**Islamic Trivia**, İslami öğrenim için hazırlanmış bir mobil uygulamadır.
-İçerik şunları kapsar:
+**Islamic Trivia**, İslami öğrenim için hazırlanmış, ücretsiz bir
+mobil uygulamadır. Başlıca bölümleri:
 
-- Kategori bazlı quiz modülleri (Akaid, İbadet, Siyer, Kur'an
-  Bilgisi, Fıkıh, Ahlak, Hadis)
-- Adaptif Hızlı Quiz
-- Tüm Kur'an-ı Kerim (Türkçe ve İngilizce mealli, tajweed renkli)
-- Kütüb-i Sitte hadis koleksiyonu
+- Konu bazlı öğrenim modülleri (Akaid, Fıkıh, Siyer, Kur'an Bilgisi,
+  Hadis Bilgisi, Ahlak, Istılahlar, Kıssalar)
+- Size göre soru seçen Hızlı Quiz
+- Arkadaşlarla düello ve soru paylaşımı
+- Kur'an-ı Kerim (mealli, tecvid renkli)
+- Hadis koleksiyonu
 - Zikir, dua ve vird sayaçları
 - Ayet beğenme ve playlist oluşturma
 
-Hizmet bireysel kullanım içindir, ücretsizdir.
+Hizmet kişisel kullanım içindir.
 
 ---
 
 ## 2. Hesap
 
-Uygulamayı kullanmak için bir hesap oluşturmanız gerekir. Hesap
-oluştururken:
-
-- Doğru ve güncel bilgi vermeniz beklenir
-- Hesabınızdaki tüm aktiviteden siz sorumlusunuz.
-- Hesap bilgilerinizin üçüncü kişilerle paylaşılmasından doğabilecek her türlü zarardan sorumluluk tarafınıza aittir.
+Uygulamanın çoğu özelliği için bir hesap gerekir. Hesabınızı siz
+yönetirsiniz: bilgilerinizi güncel tutmanızı ve giriş bilgilerinizi
+kimseyle paylaşmamanızı rica ederiz. Hesabınız üzerinden yapılan
+işlemler size ait sayılır.
 
 ---
 
-## 3. Kabul edilebilir kullanım
+## 3. Birlikte uyduğumuz kurallar
 
-Aşağıdakileri **yapmamayı** kabul ediyorsunuz:
+Uygulamanın herkes için güvenli ve adil kalması için şunlardan
+kaçınmanızı bekliyoruz:
 
-- Uygulamayı veya altyapısını **tersine mühendislik** ile çözmek
-- **Otomatik araç / bot** kullanarak veri çekmek veya sunucuyu
-  yormak
-- Sahte hesaplar oluşturmak veya başkasının kimliğine bürünmek
-- Uygulamada bug suistimal ederek **adil olmayan üstünlük** elde
-  etmek
-- İçeriği izinsiz **kopyalayıp dağıtmak**
-- Uygulamayı **yasadışı amaçlar** için kullanmak
+- Uygulamayı veya altyapısını tersine mühendislikle çözmek
+- Otomatik araçlarla veri çekmek veya sunucuları zorlamak
+- Sahte hesap açmak ya da başkasının kimliğine bürünmek
+- Hataları kullanarak düellolarda veya sıralamalarda haksız üstünlük
+  elde etmek
+- İçeriği izinsiz kopyalayıp dağıtmak
+- Uygulamayı hukuka aykırı amaçlarla kullanmak
 
-Bu kuralları ihlal halinde hesabınız **uyarı verilmeden askıya
-alınabilir veya silinebilir**.
+Bu kuralların ihlalinde önce sizinle iletişime geçmeye çalışırız;
+gerekirse hesabı askıya alabilir veya kapatabiliriz.
 
 ---
 
-## 4. İçerik hakkında — DİKKAT
+## 4. Dini içerik hakkında
 
-Uygulama dini içerik sunar. Bu içerik:
+Uygulama dini bilgi içerir ve bunu özenle hazırlarız; yine de şunu
+bilmenizi isteriz:
 
-- **"Olduğu gibi"** sunulur — mutlak doğruluk garantisi verilmez
-- **Genel bilgilendirme** amaçlıdır, **fıkhi danışmanlık değildir**
-- Tartışmalı mezhebî konularda Diyanet İlmihali ve klasik kaynaklara
-  yaslanılır, ancak mutlak doğruluk garantisi verilmez.
+- İçerik **genel bilgilendirme** amaçlıdır, fetva veya fıkhi
+  danışmanlık yerine geçmez.
+- Mezhepler arası farklılık olan konularda Diyanet İlmihali ve klasik
+  kaynaklar esas alınır; bu konularda tek bir doğru olduğunu iddia
+  etmeyiz.
+- Hayatınızı etkileyecek dini bir karar için lütfen yetkili bir kaynağa
+  (Diyanet, müftülük, ilahiyatçı) danışın.
 
-**Dini bir konuda kesin hüküm gerektiren durumlarda mutlaka yetkili
-bir İslami otorite ile (Diyanet, Müftülük, İlahiyatçı)
-görüşmelisiniz.** Uygulamadaki bilgilere dayanarak alacağınız
-kararların sorumluluğu **size** aittir.
-
-İçerikte hata gördüyseniz lütfen **islamstrivia@gmail.com** üzerinden
-bildirin; en kısa sürede düzeltilir.
+Bir hata fark ederseniz **islamstrivia@gmail.com** adresine yazmanız
+bizi sevindirir; en kısa sürede düzeltiriz.
 
 ---
 
 ## 5. Fikri mülkiyet
 
-- Uygulamanın **yazılımı ve tasarımı** Kağan Mert Yılmaz'a aittir
-- **Kur'an-ı Kerim**, **hadis koleksiyonları** ve **klasik dua/zikir
-  metinleri** İslami mirasın parçası olarak kamuya açık metinlerdir
-- Quiz **soru metinleri** uygulamaya özgüdür; izinsiz çoğaltılamaz
-- Tasarım sistemi (3D buton, medallion, vb.) lisanslı olmayan bir
-  proje olarak Uygulama'ya özgüdür
+- Uygulamanın yazılımı, tasarımı, maskotu ve özgün soru metinleri
+  **Islamic Trivia ekibine (Hüseyin Kıran ve Kağan Mert Yılmaz)** aittir;
+  izinsiz çoğaltılamaz ve dağıtılamaz.
+- Kur'an-ı Kerim, hadis koleksiyonları ve klasik dua/zikir metinleri
+  İslami mirasın parçasıdır; bunlar üzerinde hak iddia etmiyoruz.
+- Mealler ve bazı metinler kaynaklarında belirtilen lisanslarla
+  kullanılır.
 
 ---
 
-## 6. Sorumluluk reddi
+## 6. Sorumluluk
 
-Uygulama **"olduğu gibi"** ve **"mevcut olduğu kadarıyla"** sunulur.
-Aşağıdakiler için **açık veya zımni hiçbir garanti verilmez**:
+Uygulama ücretsiz bir gönüllü çalışmasıdır ve "olduğu gibi" sunulur.
+Elimizden geleni yaparız; ancak kesintisiz çalışacağını, hatasız
+olduğunu veya her içeriğin mutlak doğru olduğunu taahhüt edemeyiz.
 
-- Uygulamanın kesintisiz çalışacağı
-- Hatasız olduğu
-- İçeriğin mutlak doğru olduğu
-- Belli bir amaca uygunluğu
-
-**Geliştirici (Kağan Mert Yılmaz) Uygulama'nın kullanımından
-kaynaklanan doğrudan veya dolaylı hiçbir zarardan sorumlu tutulamaz**
-(veri kaybı, kâr kaybı, manevi zarar, üçüncü taraf iddiaları dahil).
-
-Yasal olarak sorumluluk reddi mümkün olmayan durumlarda,
-sorumluluğumuz **toplam yasal asgariye** sınırlıdır.
+Yasaların izin verdiği ölçüde, geliştiriciler Uygulamanın
+kullanımından doğan dolaylı zararlardan (veri kaybı, kazanç kaybı vb.)
+sorumlu tutulamaz. Yasal olarak sınırlanamayan sorumluluklar saklıdır.
 
 ---
 
 ## 7. Hesabınızı silme
 
-İstediğiniz an Uygulama içinden hesabınızı silebilirsiniz:
-**Ayarlar → Hesabı Sil**. Bu işlem **tüm verilerinizi anında ve geri
-alınamaz şekilde** siler. Detaylar için [Gizlilik
-Politikası](./privacy.md) Madde 7'ye bakınız.
+İstediğiniz an **Ayarlar → Hesabı Sil** yolundan hesabınızı
+silebilirsiniz. Bu işlem verilerinizi kalıcı olarak siler. Ayrıntılar
+için [Gizlilik Politikası](./privacy.md) 7. maddeye bakabilirsiniz.
 
 ---
 
 ## 8. Hizmette değişiklik
 
-Uygulamayı geliştirmeye devam ediyoruz. Bu Şartlar veya Uygulama'nın
-özellikleri **önceden bildirim** ile değiştirilebilir. Önemli
-değişiklikler Uygulama içinde duyurulur.
-
-Belli bir özelliği kullanılamaz hale getirme hakkını saklı tutarız —
-ücretsiz hizmet olduğu için belirli bir özelliğin sürekliliği
-garanti edilmez.
+Uygulamayı geliştirmeye devam ediyoruz. Bu şartlar ve Uygulamanın
+özellikleri zamanla değişebilir; önemli değişiklikleri Uygulama içinde
+duyururuz. Ücretsiz bir hizmet olduğu için belirli bir özelliğin
+süresiz sunulacağını garanti edemeyiz.
 
 ---
 
 ## 9. Geçerli hukuk
 
-Bu Şartlar **Türkiye Cumhuriyeti hukukuna** tabidir. Anlaşmazlıklarda
-**İstanbul Mahkemeleri ve İcra Daireleri** yetkilidir.
+Bu şartlar Türkiye Cumhuriyeti hukukuna tabidir; uyuşmazlıklarda
+İstanbul mahkemeleri ve icra daireleri yetkilidir.
 
-KVKK haklarınız konusunda Kişisel Verileri Koruma Kurumu'na şikayette
-bulunabilirsiniz: <https://www.kvkk.gov.tr/>
+Kişisel verilerinizle ilgili haklarınız için Kişisel Verileri Koruma
+Kurumu'na başvurabilirsiniz: <https://www.kvkk.gov.tr/>
 
 ---
 
 ## 10. İletişim
 
-Soru, talep ve geri bildirimler için:
+Soru, öneri ve geri bildirimleriniz için:
 
-**Kağan Mert Yılmaz**
+**Islamic Trivia ekibi** — Hüseyin Kıran, Kağan Mert Yılmaz
 E-posta: **islamstrivia@gmail.com**
 
 ---
 
-*Bu Şartlar Türkçedir. İngilizce çevirisi ileride eklenecektir.*
+*Bu şartlar Türkçedir. İngilizce çevirisi ileride eklenecektir.*

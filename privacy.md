@@ -4,7 +4,7 @@ title: Gizlilik Politikası
 
 # Islamic Trivia — Gizlilik Politikası
 
-**Son güncelleme:** 2026-06-28
+**Son güncelleme:** 2026-12-27
 
 Bu belge, **Islamic Trivia** mobil uygulamasının (bundan sonra "Uygulama")
 kullanıcılarından hangi verileri topladığını, neden topladığını, nasıl
@@ -16,7 +16,7 @@ sakladığını ve haklarınızı nasıl kullanabileceğinizi anlatır.
 
 | | |
 |--|--|
-| Veri sorumlusu | **Kağan Mert Yılmaz** (bireysel geliştirici) |
+| Veri sorumlusu | **Hüseyin Kıran ve Kağan Mert Yılmaz** (Islamic Trivia ekibi, bireysel geliştiriciler) |
 | İletişim | **islamstrivia@gmail.com** |
 | Uygulama | Islamic Trivia — Mobil İslami Öğrenme Uygulaması |
 
@@ -198,7 +198,7 @@ yeni veri paylaşımı) Uygulama içinde bir bildirimle duyurulur.
 
 Gizlilik ile ilgili tüm soru, talep ve şikayetler için:
 
-**Kağan Mert Yılmaz**
+**Islamic Trivia ekibi** — Hüseyin Kıran, Kağan Mert Yılmaz
 E-posta: **islamstrivia@gmail.com**
 
 ---
